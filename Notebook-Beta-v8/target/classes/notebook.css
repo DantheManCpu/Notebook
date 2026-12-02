@@ -1,0 +1,24 @@
+/* Text styles applied to selected text in a book. */
+.bold      { -fx-font-weight: bold; }
+.italic    { -fx-font-style: italic; }
+.strike    { -fx-strikethrough: true; }
+.underline { -fx-underline: true; }
+
+/* Paragraph alignment (left is the default). */
+.center    { -fx-text-alignment: center; }
+.right     { -fx-text-alignment: right; }
+
+/* Font size of part of a book (see NotebookView.FONT_SIZES). */
+.size-8 { -fx-font-size: 8px; }
+.size-10 { -fx-font-size: 10px; }
+.size-12 { -fx-font-size: 12px; }
+.size-14 { -fx-font-size: 14px; }
+.size-16 { -fx-font-size: 16px; }
+.size-18 { -fx-font-size: 18px; }
+.size-20 { -fx-font-size: 20px; }
+.size-24 { -fx-font-size: 24px; }
+.size-28 { -fx-font-size: 28px; }
+.size-32 { -fx-font-size: 32px; }
+.size-36 { -fx-font-size: 36px; }
+.size-48 { -fx-font-size: 48px; }
+.size-72 { -fx-font-size: 72px; }
